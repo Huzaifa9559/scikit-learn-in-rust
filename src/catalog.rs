@@ -3,8 +3,6 @@ pub use ferrolearn_core::{Fit, FitTransform, PartialFit, Predict, Transform};
 #[doc(inline)]
 pub use ferrolearn_datasets as datasets;
 #[doc(inline)]
-pub use ferrolearn_kernel as gaussian_process;
-#[doc(inline)]
 pub use ferrolearn_model_sel as model_selection;
 #[doc(inline)]
 pub use ferrolearn_neural as neural_network;
